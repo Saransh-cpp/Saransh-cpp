@@ -5,7 +5,7 @@ I am an MSc in computational science and engineering student at EPFL - École Po
 
 In my past life (before joining EPFL), I was a research software engineer (RSE) at UCL’s Advanced Research Computing Centre, where I worked on automatic differentiation, HPC, and DevOps projects. In the same life (even before UCL), I worked as a RSE at CERN (under the Princeton Institute for Computational Science and Engineering), doing similar things for computational high-energy physics software.
 
-I am currently interested in **Machine Learning Engineering** (Computer Vision and HCI, Systems for ML), **High-Performance Computing** (Scientific Computing, Numerical and Data-Intensive Computational Methods), and **Software Engineering** (Python, for and not for science). I advocate for and am extremely passionate about **open-source** and **open-science**.
+I am currently interested in **Machine Learning Engineering** (Computer Vision and HCI, Systems for ML, MLOps), **High-Performance Computing** (Scientific Computing, Numerical and Data-Intensive Computational Methods), and **Software Engineering** (Python, for and not for science). I advocate for and am extremely passionate about **open-source** and **open-science**.
 
 ## Open-Source work
 
