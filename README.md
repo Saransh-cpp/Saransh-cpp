@@ -1,11 +1,11 @@
 You are probably looking for [my website](https://Saransh-cpp.github.io), specifically, the [open-source page](https://saransh-cpp.github.io/opensource/).
 
 
-I am an MSc in computational science and engineering student at EPFL - École Polytechnique Fédérale de Lausanne / Swiss Federal Technology Institute of Lausanne. I also work part-time as a junior machine learning engineer (MLE) at Logitech, Switzerland (Video AI/ML team). Previously, I was an MLE intern at Logitech (Cognitive AI team), where I wrote novel gaze tracking algorithms for their next-generation webcams.
+I am an MSc in computational science and engineering student at EPFL - École Polytechnique Fédérale de Lausanne / Swiss Federal Technology Institute of Lausanne. My coursework and projects revolve around Machine Learning and High Performance Computing. I also work part-time as a junior machine learning engineer (MLE) at Logitech Switzerland, doing MLOps for the Video AI/ML team. Previously, I was an MLE intern at Logitech (Cognitive AI team), where I wrote novel gaze tracking algorithms for their next-generation webcams.
 
 In my past life (before joining EPFL), I was a research software engineer (RSE) at UCL’s Advanced Research Computing Centre, where I worked on automatic differentiation, HPC, and DevOps projects. In the same life (even before UCL), I worked as a RSE at CERN (under the Princeton Institute for Computational Science and Engineering), doing similar things for computational high-energy physics software.
 
-I am currently interested in **Machine Learning Engineering** (Computer Vision and HCI, Systems for ML, MLOps), **High-Performance Computing** (Scientific Computing, Numerical and Data-Intensive Computational Methods), and **Software Engineering** (Python, for and not for science). I advocate for and am extremely passionate about **open-source** and **open-science**.
+I am currently interested in **Machine Learning Engineering** (Computer Vision and HCI, Systems for ML, MLOps), **High-Performance Computing** (Scientific Computing, Numerical and Data-Intensive Computational Methods), and **Software Engineering** (Python, for and not for science).
 
 ## Open-Source work
 
